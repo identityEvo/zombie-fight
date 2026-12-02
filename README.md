@@ -13,7 +13,7 @@ npm install
 npm run dev        # http://localhost:5173
 ```
 
-Build for production:
+Build for productions:
 
 ```bash
 npm run build      # outputs static site to dist/
